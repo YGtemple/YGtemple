@@ -385,6 +385,8 @@
 
 [zhuxin](https://github.com/YGtemple/zhuxin)<br/><sub>个人简历与作品集</sub>
 
+[全国计算机二级 C 语言程序设计](https://github.com/YGtemple/YGtemple)<br/><sub>2026 年 9 月通过，成绩良好</sub>
+
 </td>
 </tr>
 </table>
