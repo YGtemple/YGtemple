@@ -385,6 +385,8 @@ Maze pathfinding with five algorithms and a set of measured performance comparis
 
 [zhuxin](https://github.com/YGtemple/zhuxin)<br/><sub>Résumé and portfolio</sub>
 
+[NCRE Level 2 – C Language](https://github.com/YGtemple/YGtemple)<br/><sub>Passed Sep 2026, Grade: Good</sub>
+
 </td>
 </tr>
 </table>
